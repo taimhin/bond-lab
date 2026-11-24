@@ -1058,6 +1058,22 @@ function getQuestionZh(c, step){
       misconception:"elements"
     };
   }
+  if (step === 1 && c.id === "nh4cl"){
+    return {
+      kicker:"步驟 2 · 離子例外",
+      title:"NH4Cl 只含非金屬，為何仍是離子化合物？",
+      sub:"看離子，不只看元素。",
+      options:["它含 NH₄⁺ 和 Cl⁻ 離子", "原子之間共享電子", "它有離域電子海"],
+      correct:0,
+      hint:"NH4Cl 含多原子離子。",
+      why:[
+        "正確——NH4Cl 由 NH₄⁺ 和 Cl⁻ 離子組成，所以是離子化合物。",
+        "共享電子是共價鍵，不是 NH4Cl 中的離子鍵。",
+        "離域電子海是金屬鍵，不是 NH4Cl 的模型。"
+      ],
+      misconception:"nh4-rule"
+    };
+  }
   if (step === 1){
     return {
       kicker:"步驟 2 · 電子行為",
@@ -1161,6 +1177,22 @@ function getQuestion(c, step){
       hint:"A metal is usually on the left of the periodic table; a non-metal is on the right. But NH4Cl is a special case.",
       why:ELEMENT_WHY,
       misconception:"elements"
+    };
+  }
+  if (step === 1 && c.id === "nh4cl"){
+    return {
+      kicker:"Step 2 · Ionic exception",
+      title:"Why is NH4Cl ionic if it contains only non-metals?",
+      sub:"Look at the ions, not just the elements.",
+      options:["It contains NH₄⁺ and Cl⁻ ions", "It shares electrons between atoms", "It has a sea of delocalised electrons"],
+      correct:0,
+      hint:"NH4Cl contains a polyatomic ion.",
+      why:[
+        "Correct — NH4Cl is made of NH₄⁺ and Cl⁻ ions, so it is ionic.",
+        "Sharing electrons is covalent bonding, not the ionic bond in NH4Cl.",
+        "A sea of delocalised electrons is the metallic model, not NH4Cl."
+      ],
+      misconception:"nh4-rule"
     };
   }
   if (step === 1){
@@ -1299,7 +1331,7 @@ function renderMission(){
       </div>
       <div class="evidence">
         <div class="evidence-row ${rev.has(0) ? 'on' : ''}"><span>${t("Elements", "元素")}</span><b>${rev.has(0) ? elementOptions()[c.elements] : '—'}</b></div>
-        <div class="evidence-row ${rev.has(1) ? 'on' : ''}"><span>${t("Electrons", "電子")}</span><b>${rev.has(1) ? t(["Transferred","Shared","Delocalised"][c.electron], ["轉移","共享","離域"][c.electron]) : '—'}</b></div>
+        <div class="evidence-row ${rev.has(1) ? 'on' : ''}"><span>${t("Electrons", "電子")}</span><b>${rev.has(1) ? (c.id === "nh4cl" ? t("Ionic ions (NH₄⁺, Cl⁻)", "離子（NH₄⁺、Cl⁻）") : t(["Transferred","Shared","Delocalised"][c.electron], ["轉移","共享","離域"][c.electron])) : '—'}</b></div>
         <div class="evidence-row ${rev.has(2) ? 'on' : ''}"><span>${t("Bond", "化學鍵")}</span><b>${rev.has(2) ? bondLabel(c.bond) : '—'}</b></div>
         <div class="evidence-row ${rev.has(3) ? 'on' : ''}"><span>${t("Structure", "結構")}</span><b>${rev.has(3) ? structureShort(c) : '—'}</b></div>
       </div>
@@ -1511,7 +1543,7 @@ function renderCaseDone(){
     <div class="diagram-lg">${caseDiagram(c)}</div>
     <div class="key-grid">
       <div class="key-cell"><div class="l">${t("Composition", "組成")}</div><div class="v">${elementOptions()[c.elements]}</div></div>
-      <div class="key-cell"><div class="l">${t("Electrons", "電子")}</div><div class="v">${t(["Transferred","Shared","Delocalised"][c.electron], ["轉移","共享","離域"][c.electron])}</div></div>
+      <div class="key-cell"><div class="l">${t("Electrons", "電子")}</div><div class="v">${c.id === "nh4cl" ? t("Ionic ions (NH₄⁺, Cl⁻)", "離子（NH₄⁺、Cl⁻）") : t(["Transferred","Shared","Delocalised"][c.electron], ["轉移","共享","離域"][c.electron])}</div></div>
       <div class="key-cell"><div class="l">${t("Structure", "結構")}</div><div class="v">${structureShort(c)}</div></div>
       ${extra}
     </div>
