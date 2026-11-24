@@ -718,6 +718,7 @@ try {
   if (saved === "zh" || saved === "en") LANG = saved;
 } catch(e){}
 document.documentElement.lang = LANG === "zh" ? "zh-Hant" : "en";
+document.title = LANG === "zh" ? "Bond Lab — 化學鍵任務" : "Bond Lab — Chemical Bonding Mission";
 function isZh(){ return LANG === "zh"; }
 function t(en, zh){ return isZh() ? zh : en; }
 function langButton(){
@@ -1775,6 +1776,7 @@ function setLang(lang){
   LANG = lang === "zh" ? "zh" : "en";
   try { localStorage.setItem("bondlab-lang", LANG); } catch(e){}
   document.documentElement.lang = LANG === "zh" ? "zh-Hant" : "en";
+  document.title = LANG === "zh" ? "Bond Lab — 化學鍵任務" : "Bond Lab — Chemical Bonding Mission";
   closeModal();
   render();
 }
