@@ -56,7 +56,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="pulse-dot"></span> F4 CHEMISTRY · INTERACTIVE REVISION</p>
           <h1 id="home-title">See the electrons.<br><em>Master the bond.</em></h1>
-          <p class="hero-lead">A six-mission learning game that turns chemical bonding into something you can see, test and explain.</p>
+          <p class="hero-lead">Six missions. Instant feedback. Clear explanations.</p>
           <div class="hero-actions">
             <button class="btn btn-primary btn-large" id="start-game"><svg><use href="#i-play"/></svg><span>Start the mission</span><svg class="end-icon"><use href="#i-arrow"/></svg></button>
             <button class="btn btn-ghost btn-large" data-nav="learn">Learn the basics</button>
@@ -88,31 +88,13 @@
           <div class="floating-electron electron-one">e⁻</div><div class="floating-electron electron-two">e⁻</div>
         </div>
       </div>
-
-      <section class="mission-strip">
-        <div class="shell strip-inner">
-          <div><p class="eyebrow dark">YOUR LEARNING LOOP</p><h2>Not just right or wrong.<br>Understand <em>why.</em></h2></div>
-          <ol class="loop-steps">
-            <li><span>01</span><div><h3>Classify</h3><p>Read the formula and identify the types of atoms.</p></div></li>
-            <li><span>02</span><div><h3>Track electrons</h3><p>Follow transfer, sharing or delocalisation.</p></div></li>
-            <li><span>03</span><div><h3>Repair misconceptions</h3><p>Use targeted feedback to explain every answer.</p></div></li>
-          </ol>
-        </div>
-      </section>
-
       <section class="shell bond-overview">
-        <div class="section-heading"><div><p class="eyebrow dark">THE BIG THREE</p><h2>One electron story.<br>Three bonding models.</h2></div><p>Every mission builds the same reasoning chain: <strong>formula → particles → electrons → bond → structure.</strong></p></div>
+        <div class="section-heading"><div><p class="eyebrow dark">THE BIG THREE</p><h2>One electron story.<br>Three bonding models.</h2></div><p>Use the same reasoning chain: <strong>formula → particles → electrons → bond → structure.</strong></p></div>
         <div class="bond-card-grid">
           <article class="bond-overview-card ionic-card"><div class="card-number">01 / IONIC</div><div class="mini-visual" id="home-ionic"></div><h3>Transfer & attract</h3><p>Electrons transfer from metal atoms to non-metal atoms. Oppositely charged ions attract in a giant lattice.</p><div class="example-row"><span>NaCl</span><span>CaF₂</span><span>MgO</span></div><button class="text-link" data-learn="ionic">Explore ionic bonding <svg><use href="#i-arrow"/></svg></button></article>
           <article class="bond-overview-card covalent-card"><div class="card-number">02 / COVALENT</div><div class="mini-visual" id="home-covalent"></div><h3>Share in pairs</h3><p>Non-metal atoms share pairs of electrons. Count bond pairs and lone pairs in dot-and-cross diagrams.</p><div class="example-row"><span>H₂O</span><span>CO₂</span><span>CH₄</span></div><button class="text-link" data-learn="covalent">Explore covalent bonding <svg><use href="#i-arrow"/></svg></button></article>
           <article class="bond-overview-card metallic-card"><div class="card-number">03 / METALLIC</div><div class="mini-visual" id="home-metallic"></div><h3>Delocalise & conduct</h3><p>Positive metal ion cores sit in a sea of delocalised electrons. The attraction holds the lattice together.</p><div class="example-row"><span>Cu</span><span>Fe</span><span>Al</span></div><button class="text-link" data-learn="metallic">Explore metallic bonding <svg><use href="#i-arrow"/></svg></button></article>
         </div>
-      </section>
-
-      <section class="objectives shell">
-        <div class="objectives-icon"><svg><use href="#i-target"/></svg></div>
-        <div><p class="eyebrow dark">BY THE END, YOU CAN…</p><p>Classify unfamiliar substances, explain electron behaviour, read dot-and-cross diagrams, distinguish giant structures from simple molecules, and correct common bonding misconceptions.</p></div>
-        <button class="btn btn-dark" id="objectives-start">Begin mission <svg><use href="#i-arrow"/></svg></button>
       </section>
     </section>
 
@@ -121,7 +103,7 @@
     </section>
 
     <section class="view" id="view-learn" aria-labelledby="learn-title" hidden>
-      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">THE REVISION GUIDE</p><h1 id="learn-title">Follow the <em>electrons.</em></h1><p>Bonding is about attractions between particles. Use this guide to connect what happens to electrons with the structure that forms.</p></div>
+      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">THE REVISION GUIDE</p><h1 id="learn-title">Follow the <em>electrons.</em></h1><p>Connect electron behaviour, bonding and structure.</p></div>
       <div class="shell learn-layout">
         <aside class="learn-sidebar" aria-label="Revision guide sections"><a href="#learn-ionic">01 Ionic bonding</a><a href="#learn-covalent">02 Covalent bonding</a><a href="#learn-metallic">03 Metallic bonding</a><a href="#learn-structures">04 Structure types</a><a href="#crystal-builder">05 Crystal builder</a></aside>
         <div class="learn-content">
@@ -140,18 +122,18 @@
     </section>
 
     <section class="view" id="view-clinic" aria-labelledby="clinic-title" hidden>
-      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">MISCONCEPTION CLINIC</p><h1 id="clinic-title">Wrong idea. <em>Right repair.</em></h1><p>Strong explanations do more than say “no”. Reveal each repair and practise explaining why the original statement fails.</p></div>
+      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">MISCONCEPTION CLINIC</p><h1 id="clinic-title">Wrong idea. <em>Right repair.</em></h1><p>Reveal each repair and explain why the original statement is wrong.</p></div>
       <div class="shell clinic-toolbar"><div class="filter-chips" role="group" aria-label="Filter misconceptions"><button class="selected" data-filter="all">All cases</button><button data-filter="ionic">Ionic</button><button data-filter="covalent">Covalent</button><button data-filter="metallic">Metallic</button><button data-filter="structure">Structures</button></div><span id="clinic-count" class="mono">6 CASES</span></div>
       <div class="shell clinic-grid" id="clinic-grid"></div>
     </section>
 
     <section class="view" id="view-glossary" aria-labelledby="glossary-title" hidden>
-      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">SCIENCE, IN YOUR OWN WORDS</p><h1 id="glossary-title">Bonding <em>glossary.</em></h1><p>Search the essential vocabulary. Precise words make precise explanations.</p></div>
+      <div class="page-hero shell narrow-hero"><p class="eyebrow dark">SCIENCE, IN YOUR OWN WORDS</p><h1 id="glossary-title">Bonding <em>glossary.</em></h1><p>Search essential bonding terms.</p></div>
       <div class="shell glossary-wrap"><label class="search-box"><svg><use href="#i-search"/></svg><input type="search" id="glossary-search" placeholder="Search a term or definition…" autocomplete="off"><span class="mono" id="glossary-count"></span></label><div class="glossary-list" id="glossary-list"></div><p class="empty-state" id="glossary-empty" hidden>No matching terms. Try “electron”, “lattice” or “pair”.</p></div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><div class="footer-brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><div><strong>BOND/LAB</strong><p>Designed for curious F4 chemists.</p></div></div><div class="footer-note"><p>AI-assisted educational project. Chemistry content should be reviewed with school notes before submission.</p><button id="open-project-notes">Project & accessibility notes</button></div><button class="btn btn-footer" id="footer-start">Play the mission <svg><use href="#i-arrow"/></svg></button></div></footer>
+  <footer class="site-footer"><div class="shell footer-inner"><div class="footer-brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><div><strong>BOND/LAB</strong><p>F4 Chemistry</p></div></div><div class="footer-note"><p>AI-assisted project. Verify content with school notes.</p><button id="open-project-notes">Notes</button></div><button class="btn btn-footer" id="footer-start">Play the mission <svg><use href="#i-arrow"/></svg></button></div></footer>
 
   <dialog id="project-dialog" class="modal"><button class="modal-close icon-btn" data-close-dialog aria-label="Close"><svg><use href="#i-close"/></svg></button><p class="eyebrow dark">PROJECT NOTES</p><h2>Built for learning, not just points.</h2><p>Bond Lab follows the supplied F4 interdisciplinary project brief: a browser-based revision game with feedback, progress tracking, all three bond types, misconception repair, unfamiliar formulae, dot-and-cross diagrams and a final revision summary.</p><h3>Your progress</h3><p>Answers and play time are stored only in this browser using local storage. Nothing is sent to a server. Use “Reset progress” on the mission screen to remove your saved game.</p><h3>Accessibility</h3><p>The site supports keyboard navigation, visible focus states, reduced-motion preferences and responsive layouts. Scientific notation is written as readable text as well as displayed visually.</p><h3>Project brief</h3><p>Web game and poster submission: <strong>18 December 2026</strong>. Presentation: <strong>December 2026</strong>. This website addresses the web-game component only.</p><h3>AI-use declaration</h3><p>AI assisted with the website structure, code, visual design and draft learning content. The submitting students should test the game, verify every statement against reliable class references, record their edits and credit any third-party assets they add.</p></dialog>
 
@@ -161,4 +143,5 @@
   <script src="app.js"></script>
 </body>
 </html>
+
 

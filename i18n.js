@@ -374,6 +374,17 @@
     ['Thank you — feedback saved.','謝謝——意見已儲存。'],['Download the record as evidence of your pilot test, or close this window.','可下載記錄作為試用測試證明，或關閉此視窗。'],['Download pilot record','下載試用記錄'],
     ['MISSION COMPLETE','任務完成'],['Close','關閉'],['Revision guide sections','複習指南章節']
   ]);
+  entries.push(...[
+    ['Six missions. Instant feedback. Clear explanations.','六個任務。即時批改。清晰解說。'],
+    ['Use the same reasoning chain:','使用相同的推理步驟：'],
+    ['Connect electron behaviour, bonding and structure.','連繫電子行為、化學鍵與結構。'],
+    ['Reveal each repair and explain why the original statement is wrong.','查看修正，解釋原句為何錯誤。'],
+    ['Search essential bonding terms.','搜尋化學鍵詞彙。'],
+    ['F4 Chemistry','中四化學'],
+    ['AI-assisted project. Verify content with school notes.','AI 輔助專案。請對照課堂筆記核實內容。'],
+    ['Notes','說明'],
+    ['Six substances completed. Keep the reasoning chain, not just the answers.','已完成六種物質。記住推理過程，而不只是答案。']
+  ]);
   const ZH = Object.fromEntries(entries);
   const originals = new WeakMap(), attrOriginals = new WeakMap();
   let language = 'en';
@@ -427,6 +438,7 @@
   window.BondLabI18n={t:translated,translate,setLanguage,get:()=>language,has:en=>!!ZH[en]||dynamic(en)!==en};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
 
 
 
